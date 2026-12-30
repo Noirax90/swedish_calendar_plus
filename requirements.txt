@@ -1,4 +1,8 @@
 colorlog==6.12.0
+# Keep in sync with homeassistant/package_constraints.txt for the Home Assistant
+# version pulled in by pytest-homeassistant-custom-component; pip does not apply
+# those constraints, and habluetooth>=10 removed util.recover_adapter.
+habluetooth==7.1.2
 pip>=26.2.1
-pytest-homeassistant-custom-component==0.13.357
+pytest-homeassistant-custom-component==0.13.375
 ruff==0.17.1

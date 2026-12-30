@@ -18,3 +18,5 @@ updates:
     ignore:
       # Dependabot should not update Home Assistant as that should match the homeassistant key in hacs.json
       - dependency-name: "homeassistant"
+      # Pinned to the version Home Assistant constrains; bump together with pytest-homeassistant-custom-component
+      - dependency-name: "habluetooth"
